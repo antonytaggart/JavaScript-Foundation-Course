@@ -1,0 +1,1 @@
+[{"strings":"Hello","numbers":12345,"easyReadNumbers":1000000,"decimalNumbers":0.5,"booleans":true,"objects":{"width":10,"height":20,"length":30},"arrays":[1,2,3,4,5],"sums":4,"nulls":null,"notANumbers":null}]

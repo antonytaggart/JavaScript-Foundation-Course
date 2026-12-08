@@ -1,0 +1,5 @@
+let string1 = "She shouted \"Pass the ball!\""
+let string2 = 'I wouldn\'t use single quotation marks here'
+
+console.log(string1)
+console.log(string2)
