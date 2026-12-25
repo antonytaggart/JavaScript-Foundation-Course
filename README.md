@@ -3,7 +3,7 @@
 Welcome to the official code repository for the **JavaScript Foundation Course** by Antony Taggart. This repository contains the completed `.html` and `.js` task files from both parts of the course so you can check your work or compare solutions as you progress.
 
 * **Read the course free online:** [javascriptfoundationcourse.com](https://javascriptfoundationcourse.com)
-* **Get the paperback:** *Available soon on Amazon*
+* **Get the paperback:** [Available on Amazon](https://www.amazon.com/dp/1065640706)
 
 ---
 
